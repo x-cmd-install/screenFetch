@@ -27,9 +27,9 @@ x install screenFetch
 
 评分最低的几项:
 
+- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -43,7 +43,7 @@ x install screenFetch
 
 ## 流行度
 
-- **Star**: 4,081 · **Fork**: 449 · **开放 issue**: 391 · **贡献者**: 160
+- **Star**: 4,082 · **Fork**: 449 · **开放 issue**: 391 · **贡献者**: 160
 
 ## 累计统计
 
@@ -53,12 +53,12 @@ x install screenFetch
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-01 | 0 | 1 | 2 | 0 | 8 | 11 |
-| 90d | 2026-09-01 | 0 | 2 | 2 | 0 | 8 | 11 |
-| last180d | 2026-06-03 | 0 | 3 | 2 | 0 | 8 | 11 |
-| 360d | 2025-12-05 | 0 | 3 | 2 | 0 | 8 | 11 |
-| last720d | 2024-12-10 | 0 | 6 | 3 | 1 | 14 | 11 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-02 | 0 | 1 | 2 | 0 | 8 | 11 |
+| 90d | 2026-09-02 | 0 | 2 | 2 | 0 | 8 | 11 |
+| last180d | 2026-06-04 | 0 | 3 | 2 | 0 | 8 | 11 |
+| 360d | 2025-12-06 | 0 | 3 | 2 | 0 | 8 | 11 |
+| last720d | 2024-12-11 | 0 | 6 | 3 | 1 | 14 | 11 |
 
 ## 改进这些数据
 
@@ -69,4 +69,4 @@ screenFetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T07:57:13Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:17:20Z._
