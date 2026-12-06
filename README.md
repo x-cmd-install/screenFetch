@@ -43,7 +43,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,082 · **Forks**: 449 · **Open issues**: 391 · **Contributors**: 160
+- **Stars**: 4,081 · **Forks**: 449 · **Open issues**: 391 · **Contributors**: 160
 
 ## Totals (cumulative)
 
@@ -53,12 +53,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-06 | 0 | 1 | 2 | 0 | 7 | 11 |
-| 90d | 2026-09-06 | 0 | 2 | 2 | 0 | 8 | 11 |
-| last180d | 2026-06-08 | 0 | 3 | 2 | 0 | 8 | 11 |
-| 360d | 2025-12-10 | 0 | 3 | 2 | 0 | 8 | 11 |
-| last720d | 2024-12-15 | 0 | 6 | 3 | 1 | 14 | 11 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 1 | 2 | 0 | 7 | 0 |
+| 90d | 2026-09-07 | 0 | 2 | 2 | 0 | 8 | 11 |
+| last180d | 2026-06-09 | 0 | 3 | 2 | 0 | 8 | 11 |
+| 360d | 2025-12-11 | 0 | 3 | 2 | 0 | 8 | 11 |
+| last720d | 2024-12-16 | 0 | 6 | 3 | 1 | 14 | 11 |
 
 ## Improve this data
 
@@ -69,4 +69,4 @@ Install metadata for screenFetch lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:28:54Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:16:11Z._
